@@ -1,16 +1,17 @@
-## Hi there 👋
+# Good morning, I'm Benjamin-Smith-278 🔧
 
-<!--
-**Benjamin-Smith-278/Benjamin-Smith-278** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend engineer who is into podcasts
 
-Here are some ideas to get you started:
+> Morning! I'm a data engineer who enjoys coffee. Writes Perl. 🚀 ⌨️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a backend engineer. Probably debugging something. Based in Delhi, India.
+
+**Any fun fact?**
+My editor config is older than some of my repos.
+
+**Which languages do you speak?**
+Native Hungarian, conversational Arabic.
+
+**What do you do outside of code?**
+Into space and meditation. Will happily debate editor themes.
